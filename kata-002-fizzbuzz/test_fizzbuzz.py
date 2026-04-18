@@ -1,5 +1,5 @@
 # Test du script FizzBuzz
-from Kata import fizzbuzz_stage1, fizzbuzz_stage2
+from Kata002 import fizzbuzz_stage1, fizzbuzz_stage2
 
 def test_fizzbuzz_stage1():
     assert fizzbuzz_stage1(1) == "1"

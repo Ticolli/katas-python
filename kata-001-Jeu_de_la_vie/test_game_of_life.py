@@ -1,4 +1,4 @@
-from Kata import count_live_neighbors, next_generation
+from Kata001 import count_live_neighbors, next_generation
 
 # count_live_neighbors
 def test_cellule_isolee_a_zero_voisins():
