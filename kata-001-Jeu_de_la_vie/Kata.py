@@ -4,7 +4,7 @@ import random
 
 
 #Jeu de la vie logic
-def count_live_neighbors(row, col):
+def count_live_neighbors(grid,row, col):
     count = 0
     for i in range(-1, 2):
         for j in range(-1, 2):
@@ -15,13 +15,13 @@ def count_live_neighbors(row, col):
                 count += grid[r][c]
     return count
 
-def next_generation():
+def next_generation(grid):
     rows = len(grid)
     cols = len(grid[0])
     new_grid = [[0 for _ in range(cols)] for _ in range(rows)]
     for row in range(len(grid)):
         for col in range(len(grid[0])):
-            live_neighbors = count_live_neighbors(row, col)
+            live_neighbors = count_live_neighbors(grid, row, col)
             if grid[row][col] == 1:
                 if live_neighbors < 2 or live_neighbors > 3:
                     new_grid[row][col] = 0
@@ -192,7 +192,7 @@ after_id = None
 
 def run_simulation():
     global grid, after_id
-    grid = next_generation()
+    grid = next_generation(grid)
     draw_grid()
     after_id = root.after(get_speed(), run_simulation)
 
@@ -242,4 +242,5 @@ def get_speed():
     return speeds[speed_var.get()]
 
 
-root.mainloop()
+if __name__ == "__main__":
+    root.mainloop()
