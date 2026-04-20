@@ -30,10 +30,11 @@ python -m pytest -v
 
 ## Katas complétés
 
-| #   | Nom           | Difficulté | Concepts           |
-| --- | ------------- | ----------- | ------------------ |
-| 001 | Jeu de la vie | ⭐          | Interface et algo  |
-| 002 | FizzBuzz      | ⭐          | Modulo, conditions |
+| #   | Nom               | Difficulté | Concepts                          |
+| --- | ----------------- | ----------- | --------------------------------- |
+| 001 | Jeu de la vie     | ⭐          | Interface et algo                 |
+| 002 | FizzBuzz          | ⭐          | Modulo, conditions                |
+| 003 | String Calculator | ⭐⭐        | Regex, gestion d'erreurs, parsing |
 
 ## Ce que je travaille
 
